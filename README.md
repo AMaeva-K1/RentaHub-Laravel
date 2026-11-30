@@ -1,4 +1,4 @@
-# Locations-project
+# RentalHub Laravel
 
 Application web de **location de véhicules, de logements et de places de parking**, développée avec **Laravel 8**.
 Réalisé en 2023.
